@@ -1,0 +1,62 @@
+[
+  {
+    "city": "Washington",
+    "rent_monthly": 2168.0,
+    "daycare_monthly": 4474.0,
+    "median_wage_2025": 71060
+  },
+  {
+    "city": "New York",
+    "rent_monthly": 1932.0,
+    "daycare_monthly": 2833.0,
+    "median_wage_2025": 61430
+  },
+  {
+    "city": "Houston",
+    "rent_monthly": 1550.0,
+    "daycare_monthly": 1784.0,
+    "median_wage_2025": 49410
+  },
+  {
+    "city": "Chicago",
+    "rent_monthly": 1620.0,
+    "daycare_monthly": 2370.0,
+    "median_wage_2025": 54720
+  },
+  {
+    "city": "Philadelphia",
+    "rent_monthly": 1638.0,
+    "daycare_monthly": 2308.0,
+    "median_wage_2025": 54310
+  },
+  {
+    "city": "Miami",
+    "rent_monthly": 2151.0,
+    "daycare_monthly": 1799.0,
+    "median_wage_2025": 48640
+  },
+  {
+    "city": "Los Angeles",
+    "rent_monthly": 2170.0,
+    "daycare_monthly": 2444.0,
+    "median_wage_2025": 55850
+  },
+  {
+    "city": "Phoenix",
+    "rent_monthly": 1836.0,
+    "daycare_monthly": 2433.0,
+    "median_wage_2025": 51380
+  },
+  {
+    "city": "Dallas",
+    "rent_monthly": 1744.0,
+    "daycare_monthly": 1871.0,
+    "median_wage_2025": 51440
+  },
+  {
+    "city": "Atlanta",
+    "rent_monthly": 1813.0,
+    "daycare_monthly": 1947.0,
+    "median_wage_2025": 51170
+  }
+]

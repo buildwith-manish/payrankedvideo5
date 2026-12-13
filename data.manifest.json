@@ -5,15 +5,15 @@
     {
       "id": "state_tax_gap",
       "file": "data/state_tax_gap.json",
-      "sourceName": "Combined: income_needed_50pct (payranked-video4, derived from NDCP/BLS/Census/ACS, 50%-of-gross rent+daycare rule, no state tax) + BLS OEWS median annual wage 2025 (payranked-video3 branch video-3) + 2025/2026 state and local individual income tax brackets/rates (NY, NYC resident wage tax, CA FTB Schedule Y, DC OTR, Philadelphia resident wage tax, IL, AZ, GA, flat; TX/FL no income tax) from Tax Foundation, NerdWallet, CA FTB, DC OTR and Philadelphia Dept. of Revenue",
-      "url": "https://taxfoundation.org/data/all/state/state-income-tax-rates-2026/",
+      "sourceName": "BLS OEWS 2025 median annual wage (all occupations, metro); video-4 rent and daycare table (ACS, DOL NDCP, BLS CPI); 2025 state and local income tax rules (DC, NY, NYC, CA, AZ, IL, PA, Philadelphia, GA; none in TX/FL)",
+      "url": "https://github.com/buildwith-manish/payrankedvideo5/blob/main/scripts/build_state_tax_gap.py",
       "retrievedDate": "2026-12-13",
       "dataYear": 2025,
       "units": "USD per year",
       "geography": "10 US metro areas",
-      "notes": "The explicit video-4 promise: combine salary-adjusted buying power, rent gap, daycare and state tax into one ranking. gap_no_state_tax = income_needed_50pct - median_wage_2025 (video-4/video-3 figures, no state tax). State/local tax computed on income_needed_50pct using a simplified MFJ standard-deduction proxy (9,200, same role as video-4s federal-tax simplifications) and 2025 MFJ brackets for NY/CA/DC, flat rates for IL/AZ/GA/PA, plus NYC and Philadelphia resident wage taxes applied to gross wages (their actual method). income_needed_50pct_with_state_tax grosses the target back up so the same 50% rule still holds after state tax (one correction pass). gap_with_state_tax = that minus median_wage_2025. Approximation, not a full tax return: no local sales/property tax, no EITC/CTC, no SDI/CA 1% MHSA surtax, no AZ/IL/GA local variations beyond the ones named. rank 1 = largest gap (worst). Washington stays #1; New York and Los Angeles swap places (LA was #2 before state tax, NY is #2 after, because NY/NYC combined marginal rate here is higher than CA at this income level); Philadelphia jumps from #7 to #5, passing Miami and Chicago, because of its flat resident wage tax on gross wages.",
+      "notes": "Gap = gross income needed (rent + daycare at 50% of gross after state/local income tax) minus ONE median worker's wage. Married filing jointly, two children, standard deductions and exemptions, no other credits. Excludes CA SDI, federal tax, health insurance, sales and property tax. Assumes residence in the core city/state while wages are metro-wide. Philadelphia daycare uses 2020 prices (CPI-adjusted). Rebuild: python3 scripts/build_state_tax_gap.py. Rank 1 = largest gap.",
       "license": "derived; underlying sources are US government public data (BLS, Census, state/city tax authorities) plus Tax Foundation/NerdWallet secondary summaries of published tax law",
-      "sha256": "e2784756d0e2c5007af5543bc89cf99fcd6068a6fceca95432e9423f398666c9"
+      "sha256": "142c3c09bdd888fe4ffa2309aeeba1ccedc3eb8d7dff3ee4b6adaa4b840477f2"
     }
   ]
 }
