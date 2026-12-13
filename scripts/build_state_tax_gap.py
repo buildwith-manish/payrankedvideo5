@@ -72,9 +72,19 @@ def build():
             row[rank] = i
     return sorted(out, key=lambda x: x['rank_gap_with_state_tax'])
 
+def rows(data):
+    """Kit row format for the countdown scenes: largest gap first."""
+    return {'rows': [{'id': r['city'].lower().replace(' ', '-'), 'label': r['city'],
+                      'value': r['gap_with_state_tax'],
+                      'detail': f"Needs ${r['income_needed_50pct_with_state_tax']:,} · Typical salary ${r['median_wage_2025']:,} · "
+                                f"State + local tax ${r['total_state_local_tax_annual']:,}"} for r in data]}
+
 if __name__ == '__main__':
-    path = ROOT / 'data/state_tax_gap.json'
-    text = json.dumps(build(), indent=2) + '\n'
-    if '--check' in sys.argv:
-        sys.exit(0 if path.read_text() == text else 'state_tax_gap.json is out of date')
-    path.write_text(text)
+    data = build()
+    files = {'data/state_tax_gap.json': data, 'data/state_tax_rows.json': rows(data)}
+    for name, obj in files.items():
+        path, text = ROOT / name, json.dumps(obj, indent=2, ensure_ascii=False) + '\n'
+        if '--check' not in sys.argv:
+            path.write_text(text)
+        elif path.read_text() != text:
+            sys.exit(f'{name} is out of date')

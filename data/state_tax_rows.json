@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "id": "washington",
+      "label": "Washington",
+      "value": 98612,
+      "detail": "Needs $169,672 · Typical salary $71,060 · State + local tax $10,272"
+    },
+    {
+      "id": "new-york",
+      "label": "New York",
+      "value": 62443,
+      "detail": "Needs $123,873 · Typical salary $61,430 · State + local tax $9,473"
+    },
+    {
+      "id": "los-angeles",
+      "label": "Los Angeles",
+      "value": 56734,
+      "detail": "Needs $112,584 · Typical salary $55,850 · State + local tax $1,884"
+    },
+    {
+      "id": "phoenix",
+      "label": "Phoenix",
+      "value": 52735,
+      "detail": "Needs $104,115 · Typical salary $51,380 · State + local tax $1,615"
+    },
+    {
+      "id": "philadelphia",
+      "label": "Philadelphia",
+      "value": 47316,
+      "detail": "Needs $101,626 · Typical salary $54,310 · State + local tax $6,926"
+    },
+    {
+      "id": "miami",
+      "label": "Miami",
+      "value": 46160,
+      "detail": "Needs $94,800 · Typical salary $48,640 · State + local tax $0"
+    },
+    {
+      "id": "chicago",
+      "label": "Chicago",
+      "value": 45475,
+      "detail": "Needs $100,195 · Typical salary $54,720 · State + local tax $4,395"
+    },
+    {
+      "id": "atlanta",
+      "label": "Atlanta",
+      "value": 42216,
+      "detail": "Needs $93,386 · Typical salary $51,170 · State + local tax $3,186"
+    },
+    {
+      "id": "dallas",
+      "label": "Dallas",
+      "value": 35360,
+      "detail": "Needs $86,800 · Typical salary $51,440 · State + local tax $0"
+    },
+    {
+      "id": "houston",
+      "label": "Houston",
+      "value": 30590,
+      "detail": "Needs $80,000 · Typical salary $49,410 · State + local tax $0"
+    }
+  ]
+}

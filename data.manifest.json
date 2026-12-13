@@ -14,6 +14,19 @@
       "notes": "Gap = gross income needed (rent + daycare at 50% of gross after state/local income tax) minus ONE median worker's wage. Married filing jointly, two children, standard deductions and exemptions, no other credits. Excludes CA SDI, federal tax, health insurance, sales and property tax. Assumes residence in the core city/state while wages are metro-wide. Philadelphia daycare uses 2020 prices (CPI-adjusted). Rebuild: python3 scripts/build_state_tax_gap.py. Rank 1 = largest gap.",
       "license": "derived; underlying sources are US government public data (BLS, Census, state/city tax authorities) plus Tax Foundation/NerdWallet secondary summaries of published tax law",
       "sha256": "142c3c09bdd888fe4ffa2309aeeba1ccedc3eb8d7dff3ee4b6adaa4b840477f2"
+    },
+    {
+      "id": "state_tax_rows",
+      "file": "data/state_tax_rows.json",
+      "sourceName": "BLS OEWS 2025 median annual wage (all occupations, metro); video-4 rent and daycare table (ACS, DOL NDCP, BLS CPI); 2025 state and local income tax rules (DC, NY, NYC, CA, AZ, IL, PA, Philadelphia, GA; none in TX/FL)",
+      "url": "https://github.com/buildwith-manish/payrankedvideo5/blob/main/scripts/build_state_tax_gap.py",
+      "retrievedDate": "2026-12-13",
+      "dataYear": 2025,
+      "units": "USD per year (gap vs one median salary)",
+      "geography": "10 US metro areas",
+      "notes": "Countdown rows made from state_tax_gap by scripts/build_state_tax_gap.py; same sources and limits.",
+      "license": "derived; underlying sources are US government public data (BLS, Census, state/city tax authorities) plus Tax Foundation/NerdWallet secondary summaries of published tax law",
+      "sha256": "33e9dc77d226932079daed2277b11d6f2e8e7abf838307e8d3f65e141ad5798a"
     }
   ]
 }

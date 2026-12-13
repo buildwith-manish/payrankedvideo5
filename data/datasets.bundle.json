@@ -1,1 +1,208 @@
-{}
+{
+  "state_tax_gap": [
+    {
+      "city": "Washington",
+      "income_needed_50pct": 159400,
+      "median_wage_2025": 71060,
+      "state_tax_annual": 10272,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 10272,
+      "income_needed_50pct_with_state_tax": 169672,
+      "gap_no_state_tax": 88340,
+      "gap_with_state_tax": 98612,
+      "gap_increase_from_state_tax": 10272,
+      "rank_gap_with_state_tax": 1,
+      "rank_gap_no_state_tax": 1
+    },
+    {
+      "city": "New York",
+      "income_needed_50pct": 114400,
+      "median_wage_2025": 61430,
+      "state_tax_annual": 5596,
+      "local_tax_annual": 3877,
+      "total_state_local_tax_annual": 9473,
+      "income_needed_50pct_with_state_tax": 123873,
+      "gap_no_state_tax": 52970,
+      "gap_with_state_tax": 62443,
+      "gap_increase_from_state_tax": 9473,
+      "rank_gap_with_state_tax": 2,
+      "rank_gap_no_state_tax": 3
+    },
+    {
+      "city": "Los Angeles",
+      "income_needed_50pct": 110700,
+      "median_wage_2025": 55850,
+      "state_tax_annual": 1884,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 1884,
+      "income_needed_50pct_with_state_tax": 112584,
+      "gap_no_state_tax": 54850,
+      "gap_with_state_tax": 56734,
+      "gap_increase_from_state_tax": 1884,
+      "rank_gap_with_state_tax": 3,
+      "rank_gap_no_state_tax": 2
+    },
+    {
+      "city": "Phoenix",
+      "income_needed_50pct": 102500,
+      "median_wage_2025": 51380,
+      "state_tax_annual": 1615,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 1615,
+      "income_needed_50pct_with_state_tax": 104115,
+      "gap_no_state_tax": 51120,
+      "gap_with_state_tax": 52735,
+      "gap_increase_from_state_tax": 1615,
+      "rank_gap_with_state_tax": 4,
+      "rank_gap_no_state_tax": 4
+    },
+    {
+      "city": "Philadelphia",
+      "income_needed_50pct": 94700,
+      "median_wage_2025": 54310,
+      "state_tax_annual": 3120,
+      "local_tax_annual": 3806,
+      "total_state_local_tax_annual": 6926,
+      "income_needed_50pct_with_state_tax": 101626,
+      "gap_no_state_tax": 40390,
+      "gap_with_state_tax": 47316,
+      "gap_increase_from_state_tax": 6926,
+      "rank_gap_with_state_tax": 5,
+      "rank_gap_no_state_tax": 7
+    },
+    {
+      "city": "Miami",
+      "income_needed_50pct": 94800,
+      "median_wage_2025": 48640,
+      "state_tax_annual": 0,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 0,
+      "income_needed_50pct_with_state_tax": 94800,
+      "gap_no_state_tax": 46160,
+      "gap_with_state_tax": 46160,
+      "gap_increase_from_state_tax": 0,
+      "rank_gap_with_state_tax": 6,
+      "rank_gap_no_state_tax": 5
+    },
+    {
+      "city": "Chicago",
+      "income_needed_50pct": 95800,
+      "median_wage_2025": 54720,
+      "state_tax_annual": 4395,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 4395,
+      "income_needed_50pct_with_state_tax": 100195,
+      "gap_no_state_tax": 41080,
+      "gap_with_state_tax": 45475,
+      "gap_increase_from_state_tax": 4395,
+      "rank_gap_with_state_tax": 7,
+      "rank_gap_no_state_tax": 6
+    },
+    {
+      "city": "Atlanta",
+      "income_needed_50pct": 90200,
+      "median_wage_2025": 51170,
+      "state_tax_annual": 3186,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 3186,
+      "income_needed_50pct_with_state_tax": 93386,
+      "gap_no_state_tax": 39030,
+      "gap_with_state_tax": 42216,
+      "gap_increase_from_state_tax": 3186,
+      "rank_gap_with_state_tax": 8,
+      "rank_gap_no_state_tax": 8
+    },
+    {
+      "city": "Dallas",
+      "income_needed_50pct": 86800,
+      "median_wage_2025": 51440,
+      "state_tax_annual": 0,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 0,
+      "income_needed_50pct_with_state_tax": 86800,
+      "gap_no_state_tax": 35360,
+      "gap_with_state_tax": 35360,
+      "gap_increase_from_state_tax": 0,
+      "rank_gap_with_state_tax": 9,
+      "rank_gap_no_state_tax": 9
+    },
+    {
+      "city": "Houston",
+      "income_needed_50pct": 80000,
+      "median_wage_2025": 49410,
+      "state_tax_annual": 0,
+      "local_tax_annual": 0,
+      "total_state_local_tax_annual": 0,
+      "income_needed_50pct_with_state_tax": 80000,
+      "gap_no_state_tax": 30590,
+      "gap_with_state_tax": 30590,
+      "gap_increase_from_state_tax": 0,
+      "rank_gap_with_state_tax": 10,
+      "rank_gap_no_state_tax": 10
+    }
+  ],
+  "state_tax_rows": {
+    "rows": [
+      {
+        "id": "washington",
+        "label": "Washington",
+        "value": 98612,
+        "detail": "Needs $169,672 · Typical salary $71,060 · State + local tax $10,272"
+      },
+      {
+        "id": "new-york",
+        "label": "New York",
+        "value": 62443,
+        "detail": "Needs $123,873 · Typical salary $61,430 · State + local tax $9,473"
+      },
+      {
+        "id": "los-angeles",
+        "label": "Los Angeles",
+        "value": 56734,
+        "detail": "Needs $112,584 · Typical salary $55,850 · State + local tax $1,884"
+      },
+      {
+        "id": "phoenix",
+        "label": "Phoenix",
+        "value": 52735,
+        "detail": "Needs $104,115 · Typical salary $51,380 · State + local tax $1,615"
+      },
+      {
+        "id": "philadelphia",
+        "label": "Philadelphia",
+        "value": 47316,
+        "detail": "Needs $101,626 · Typical salary $54,310 · State + local tax $6,926"
+      },
+      {
+        "id": "miami",
+        "label": "Miami",
+        "value": 46160,
+        "detail": "Needs $94,800 · Typical salary $48,640 · State + local tax $0"
+      },
+      {
+        "id": "chicago",
+        "label": "Chicago",
+        "value": 45475,
+        "detail": "Needs $100,195 · Typical salary $54,720 · State + local tax $4,395"
+      },
+      {
+        "id": "atlanta",
+        "label": "Atlanta",
+        "value": 42216,
+        "detail": "Needs $93,386 · Typical salary $51,170 · State + local tax $3,186"
+      },
+      {
+        "id": "dallas",
+        "label": "Dallas",
+        "value": 35360,
+        "detail": "Needs $86,800 · Typical salary $51,440 · State + local tax $0"
+      },
+      {
+        "id": "houston",
+        "label": "Houston",
+        "value": 30590,
+        "detail": "Needs $80,000 · Typical salary $49,410 · State + local tax $0"
+      }
+    ]
+  }
+}
