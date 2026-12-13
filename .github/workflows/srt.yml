@@ -1,0 +1,42 @@
+name: Subtitles (SRT)
+# Builds out/video.srt from the caption words (scripts/cues.json, or scripts/vo-words.timed.json), validates it, uploads it.
+# render.yml calls this first and does not render when it fails. Settings: srt.config.json. Usage: kit/docs/ci-reuse.md, "SRT subtitles".
+on:
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      KIT_TOKEN:
+        required: true
+jobs:
+  srt:
+    runs-on: ubuntu-latest
+    permissions: { contents: read }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          token: ${{ secrets.KIT_TOKEN }}
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      # This workflow runs the script of the kit/ submodule checked out above (not the @tag of the reusable workflows).
+      - name: The kit submodule must contain the SRT export
+        run: |
+          if [ ! -f kit/scripts/export_srt.mjs ]; then
+            echo "::error::kit/scripts/export_srt.mjs is missing. Move the kit/ submodule to a kit tag that has the SRT export (kit/docs/ci-reuse.md, SRT subtitles)."
+            exit 1
+          fi
+      # Node built-ins only, so no npm install. Exit 1 (invalid input, text or length mismatch) fails this job and so the render.
+      # --if-present: a repo that has no caption source yet skips the export; an input that exists but is empty or invalid fails.
+      - name: Export and validate the SRT
+        run: node kit/scripts/export_srt.mjs --if-present
+      # A few KB. continue-on-error: a full artifact storage quota must not block the render.
+      - uses: actions/upload-artifact@v4
+        continue-on-error: true
+        if: ${{ hashFiles('out/*.srt') != '' }}
+        with:
+          name: subtitles
+          path: |
+            out/*.srt
+            out/*.vtt
+          retention-days: 14
+          overwrite: true

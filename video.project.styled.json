@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "PayRanked Video5",
+  "format": "shorts",
+  "look": "systemDarkIndigo",
+  "skin": "flat",
+  "typeSystem": "ios",
+  "script": "scripts/lines.csv",
+  "datasets": [],
+  "scenes": [
+    {"id": "open", "type": "hook", "duration": 3, "layout": "fullBleed", "props": {"eyebrow": "PayRanked Video5", "title": "UNKNOWN"}, "lines": ["s01"]},
+    {"id": "number", "type": "stat", "duration": 4, "layout": "hero", "props": {"label": "UNKNOWN", "value": "UNKNOWN"}, "lines": ["s02"]},
+    {"id": "end", "type": "endCard", "duration": 4, "props": {"title": "UNKNOWN"}, "lines": ["s03"]}
+  ]
+}

@@ -1,0 +1,22 @@
+name: Final render
+on:
+  workflow_dispatch:
+    inputs:
+      resume_from_run: { description: 'Run id to reuse pieces from', required: false, default: '' }
+      force_rerender: { description: 'Ignore cached pieces', type: boolean, default: false }
+jobs:
+  srt:
+    permissions: { contents: read }
+    uses: ./.github/workflows/srt.yml
+    secrets: inherit
+  render:
+    needs: srt
+    permissions: { contents: read, actions: read }
+    uses: buildwith-manish/ios-motion-kit/.github/workflows/reusable-render.yml@reuse-v1
+    with:
+      comp: 'PayRanked-Video5'
+      entry: src/index.ts
+      quality: 4K
+      resume_from_run: ${{ inputs.resume_from_run }}
+      force_rerender: ${{ inputs.force_rerender }}
+    secrets: inherit

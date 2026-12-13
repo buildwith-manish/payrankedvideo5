@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "name": "PayRanked Video5",
+  "format": "long",
+  "look": "ocean",
+  "script": "scripts/lines.csv",
+  "datasets": [],
+  "scenes": [
+    {"id": "open", "type": "hook", "duration": 3, "props": {"eyebrow": "PayRanked Video5", "title": "UNKNOWN"}, "lines": ["s01"]},
+    {"id": "change", "preset": "before-after", "params": {"title": "UNKNOWN", "label": "UNKNOWN", "before": "UNKNOWN.before", "after": "UNKNOWN.after"}, "lines": ["s02"]},
+    {"id": "end", "type": "endCard", "duration": 4, "props": {"title": "UNKNOWN"}, "lines": ["s03"]}
+  ]
+}

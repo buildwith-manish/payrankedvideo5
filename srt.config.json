@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "maxChars": 42,
+  "maxLines": 2,
+  "minCue": 1.0,
+  "maxCue": 6,
+  "offsetSeconds": 0,
+  "vtt": false
+}

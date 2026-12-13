@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "threshold": 0.5,
+  "compositions": [],
+  "skip": [],
+  "frameTolerance": 0,
+  "pixelThreshold": 8
+}

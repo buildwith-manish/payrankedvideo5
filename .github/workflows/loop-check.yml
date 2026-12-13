@@ -1,0 +1,62 @@
+name: Loop check
+# Does the last frame of a clip (usually a vertical Short) lead into its first frame without a visible jump? Renders three stills per composition
+# (first, last, one before last) with this repo's own Remotion, compares them and uploads loop_report.json plus a first | last | difference image.
+# Settings: loop.config.json (all optional). shorts.yml calls this after the shorts job. Usage: kit/docs/ci-reuse.md, "Loop check".
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: 'Check only this composition (empty = the config, else every vertical composition)', required: false, default: '' }
+  workflow_call:
+    inputs:
+      id: { description: 'Check only this composition', required: false, type: string, default: '' }
+    secrets:
+      KIT_TOKEN:
+        required: true
+jobs:
+  loop:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions: { contents: read }
+    env:
+      KIT_NO_DOWNLOAD: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          token: ${{ secrets.KIT_TOKEN }}
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      # This workflow runs the script of the kit/ submodule checked out above (not the @tag of the reusable workflows).
+      - name: The kit submodule must contain the loop check
+        run: |
+          if [ ! -f kit/scripts/loop_check.mjs ]; then
+            echo "::error::kit/scripts/loop_check.mjs is missing. Move the kit/ submodule to a kit tag that has the loop check (kit/docs/ci-reuse.md, Loop check)."
+            exit 1
+          fi
+      - run: npm ci
+      - name: Kit dependencies (kit used as a submodule)
+        run: if [ -f kit/package-lock.json ]; then npm ci --prefix kit; fi
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/remotion
+            ~/.cache/ms-playwright
+            /tmp/chromium
+          key: ${{ runner.os }}-kit-chromium-123.0.1-${{ hashFiles('package-lock.json') }}
+      # Exit 1 (a loop is above the threshold, or a frame could not be rendered) fails this job. The upload below still runs.
+      - name: Loop check
+        run: |
+          ID="${{ inputs.id }}"
+          if [ -n "$ID" ]; then node kit/scripts/loop_check.mjs --id "$ID"; else node kit/scripts/loop_check.mjs; fi
+      # A few MB. continue-on-error: a full artifact storage quota must not block anything.
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && hashFiles('out/loop-check/loop_report.json') != '' }}
+        continue-on-error: true
+        with:
+          name: loop-check
+          path: |
+            out/loop-check/loop_report.json
+            out/loop-check/*_loop.png
+            out/loop-check/frames/**
+          retention-days: 14
+          overwrite: true

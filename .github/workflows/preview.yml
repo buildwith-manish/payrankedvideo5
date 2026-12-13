@@ -1,0 +1,14 @@
+name: Preview
+on:
+  workflow_dispatch:
+
+jobs:
+  preview:
+    permissions: { contents: read, actions: read, pages: write, id-token: write }
+    uses: buildwith-manish/ios-motion-kit/.github/workflows/reusable-preview.yml@reuse-v1
+    with:
+      comps: 'PayRanked-Video5'
+      entry: src/index.ts
+      scale: 0.25
+      fps: 15
+    secrets: inherit
