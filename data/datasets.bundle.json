@@ -204,5 +204,221 @@
         "detail": "Needs $80,000 · Typical salary $49,410 · State + local tax $0"
       }
     ]
+  },
+  "money_left_all": [
+    {
+      "city": "Washington",
+      "household_gross": 142120,
+      "federal_tax": 6798,
+      "payroll_tax": 10258,
+      "state_local_tax": 7248,
+      "health_premium": 8028,
+      "rent_monthly": 2168,
+      "daycare_monthly": 4474,
+      "left_monthly": 2507,
+      "price_index": 103.6,
+      "buys_monthly": 2420,
+      "rank_left": 1,
+      "rank_buys": 1
+    },
+    {
+      "city": "Miami",
+      "household_gross": 97280,
+      "federal_tax": 859,
+      "payroll_tax": 6832,
+      "state_local_tax": 0,
+      "health_premium": 7976,
+      "rent_monthly": 2151,
+      "daycare_monthly": 1799,
+      "left_monthly": 2851,
+      "price_index": 106.3,
+      "buys_monthly": 2682,
+      "rank_left": 3,
+      "rank_buys": 2
+    },
+    {
+      "city": "Phoenix",
+      "household_gross": 102760,
+      "federal_tax": 1455,
+      "payroll_tax": 7211,
+      "state_local_tax": 1369,
+      "health_premium": 8493,
+      "rent_monthly": 1836,
+      "daycare_monthly": 2433,
+      "left_monthly": 2750,
+      "price_index": 99.5,
+      "buys_monthly": 2764,
+      "rank_left": 2,
+      "rank_buys": 3
+    },
+    {
+      "city": "New York",
+      "household_gross": 122860,
+      "federal_tax": 4037,
+      "payroll_tax": 8858,
+      "state_local_tax": 8661,
+      "health_premium": 7075,
+      "rent_monthly": 1932,
+      "daycare_monthly": 2833,
+      "left_monthly": 3087,
+      "price_index": 108,
+      "buys_monthly": 2858,
+      "rank_left": 5,
+      "rank_buys": 4
+    },
+    {
+      "city": "Los Angeles",
+      "household_gross": 111700,
+      "federal_tax": 2605,
+      "payroll_tax": 7945,
+      "state_local_tax": 1360,
+      "health_premium": 7847,
+      "rent_monthly": 2170,
+      "daycare_monthly": 2444,
+      "left_monthly": 3048,
+      "price_index": 105.5,
+      "buys_monthly": 2889,
+      "rank_left": 4,
+      "rank_buys": 5
+    },
+    {
+      "city": "Philadelphia",
+      "household_gross": 108620,
+      "federal_tax": 2371,
+      "payroll_tax": 7795,
+      "state_local_tax": 7196,
+      "health_premium": 6720,
+      "rent_monthly": 1638,
+      "daycare_monthly": 2308,
+      "left_monthly": 3099,
+      "price_index": 99.9,
+      "buys_monthly": 3102,
+      "rank_left": 6,
+      "rank_buys": 6
+    },
+    {
+      "city": "Chicago",
+      "household_gross": 109440,
+      "federal_tax": 2335,
+      "payroll_tax": 7773,
+      "state_local_tax": 4465,
+      "health_premium": 7838,
+      "rent_monthly": 1620,
+      "daycare_monthly": 2370,
+      "left_monthly": 3262,
+      "price_index": 103.9,
+      "buys_monthly": 3140,
+      "rank_left": 8,
+      "rank_buys": 7
+    },
+    {
+      "city": "Atlanta",
+      "household_gross": 102340,
+      "federal_tax": 1557,
+      "payroll_tax": 7276,
+      "state_local_tax": 3276,
+      "health_premium": 7224,
+      "rent_monthly": 1813,
+      "daycare_monthly": 1947,
+      "left_monthly": 3157,
+      "price_index": 98.6,
+      "buys_monthly": 3202,
+      "rank_left": 7,
+      "rank_buys": 8
+    },
+    {
+      "city": "Dallas",
+      "household_gross": 102880,
+      "federal_tax": 1539,
+      "payroll_tax": 7265,
+      "state_local_tax": 0,
+      "health_premium": 7913,
+      "rent_monthly": 1744,
+      "daycare_monthly": 1871,
+      "left_monthly": 3565,
+      "price_index": 101.3,
+      "buys_monthly": 3519,
+      "rank_left": 9,
+      "rank_buys": 9
+    },
+    {
+      "city": "Houston",
+      "household_gross": 98820,
+      "federal_tax": 1052,
+      "payroll_tax": 6954,
+      "state_local_tax": 0,
+      "health_premium": 7913,
+      "rent_monthly": 1550,
+      "daycare_monthly": 1784,
+      "left_monthly": 3574,
+      "price_index": 98.1,
+      "buys_monthly": 3643,
+      "rank_left": 10,
+      "rank_buys": 10
+    }
+  ],
+  "money_left_rows": {
+    "rows": [
+      {
+        "id": "washington",
+        "label": "Washington",
+        "value": 2420,
+        "detail": "Left $2,507 a month · Price level 103.6"
+      },
+      {
+        "id": "miami",
+        "label": "Miami",
+        "value": 2682,
+        "detail": "Left $2,851 a month · Price level 106.3"
+      },
+      {
+        "id": "phoenix",
+        "label": "Phoenix",
+        "value": 2764,
+        "detail": "Left $2,750 a month · Price level 99.5"
+      },
+      {
+        "id": "new-york",
+        "label": "New York",
+        "value": 2858,
+        "detail": "Left $3,087 a month · Price level 108.0"
+      },
+      {
+        "id": "los-angeles",
+        "label": "Los Angeles",
+        "value": 2889,
+        "detail": "Left $3,048 a month · Price level 105.5"
+      },
+      {
+        "id": "philadelphia",
+        "label": "Philadelphia",
+        "value": 3102,
+        "detail": "Left $3,099 a month · Price level 99.9"
+      },
+      {
+        "id": "chicago",
+        "label": "Chicago",
+        "value": 3140,
+        "detail": "Left $3,262 a month · Price level 103.9"
+      },
+      {
+        "id": "atlanta",
+        "label": "Atlanta",
+        "value": 3202,
+        "detail": "Left $3,157 a month · Price level 98.6"
+      },
+      {
+        "id": "dallas",
+        "label": "Dallas",
+        "value": 3519,
+        "detail": "Left $3,565 a month · Price level 101.3"
+      },
+      {
+        "id": "houston",
+        "label": "Houston",
+        "value": 3643,
+        "detail": "Left $3,574 a month · Price level 98.1"
+      }
+    ]
   }
 }

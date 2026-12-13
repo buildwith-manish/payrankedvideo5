@@ -1,100 +1,92 @@
 # PayRanked Video5: script
 #
 # Lines starting with "#" are headings or screen directions and are NOT spoken.
-# Every other line is one voiceover line. Figures: data/state_tax_gap.json and data/state_tax_inputs.json.
-# Title: One Salary vs Two Kids: 10 US Cities Ranked (With State Tax)
-# Alternates: Washington Is $98,612 Short. I Ranked 10 Cities. / State Tax Changes This City Ranking
-# Thumbnail: $98,612 SHORT, Washington DC
+# Every other line is one voiceover line. Figures: data/money_left_all.json.
+# Title: Salary, Rent, Daycare, Taxes: 10 US Cities in One Ranking
+# Thumbnail: $2,420 LEFT, Washington DC
 
 ## hook
-# [screen: two bars, Washington. Needed $169,672 against one typical salary $71,060. Gap $98,612 slams in.]
-In Washington, a family with two young kids needs about $169,672 a year to keep rent and daycare at half its pay.
-The typical worker there earns $71,060.
-That is $98,612 short.
-I ran this for ten big cities, added state and local income tax, and put them in one ranking.
-At the end, I give the family a second salary, and most of the list changes.
+# [screen: ten cities, one paycheck bar each. Washington drains to $2,420.]
+Two parents, two typical salaries, two young kids. In Washington, what is left each month buys about $2,420 worth of life.
+In Houston, it buys $3,643.
+In my last video I promised to put it all into one ranking: salary, rent, daycare, state tax and the costs I had left out. This is it.
+And the city with the highest pay on this list finishes last.
 
 ## method
-# [screen: rent + daycare, doubled, then tax added. One earner against the need. "Estimates" chip.]
-Here is the family: two parents, an infant and a four-year-old, both kids in center daycare.
-My rule is that rent and daycare should take no more than half of pay before tax. That line is my assumption, not an official standard.
-Then I add state and local income tax, so the family still has the same amount after paying it.
-I compare that with one median salary for the metro area, across all jobs.
-Last time I promised state tax and the other costs I had left out. This ranking adds the state and local income tax only.
-Health insurance, federal tax, sales tax and property tax are still not in it.
+# [screen: salary x2, minus taxes, health premium, rent, daycare, then adjusted for local prices. "Estimates" chip.]
+The family is a married couple, each earning the median wage for their metro area, with an infant and a four-year-old in center daycare.
+From their pay I take federal income tax, payroll tax, state and local income tax, and their share of employer health insurance.
+Then rent and daycare.
+Whatever is left, I adjust for local prices, using the government's price index for goods and services other than rent.
+That is what a salary really buys, the question from my cost of living video.
+One warning if you watched the daycare video. That family had less income, so these numbers are higher. Do not compare the two.
+And food and transport still come out of what is left.
 
 ## city10
-# [screen: #10 Houston. Rent $1,550. Daycare $1,784. Needed $80,000. Salary $49,410. Tax $0.]
-Number ten, Houston. The lowest rent and the cheapest daycare of all ten cities, and no state income tax.
-One typical salary is still $30,590 short.
+# [screen: #10 Houston. Left $3,574 a month. Price level 98.1. Buys $3,643.]
+Number ten, the easiest of the ten: Houston. About $3,574 left a month.
+Prices are a little below average, so it buys $3,643. No state income tax, the lowest rent and the cheapest daycare.
 
 ## city9
-# [screen: #9 Dallas. Rent $1,744. Daycare $1,871. Needed $86,800. Salary $51,440. Tax $0.]
-Number nine, Dallas. No state income tax here either.
-The family needs $86,800, which leaves one salary $35,360 short.
+# [screen: #9 Dallas. Left $3,565. Price level 101.3. Buys $3,519.]
+Number nine, Dallas. It has $3,565 left, almost the same as Houston.
+Slightly higher prices bring it down to $3,519.
 
 ## city8
-# [screen: #8 Atlanta. Rent $1,813. Daycare $1,947. Needed $93,386. Salary $51,170. Tax $3,186.]
-Number eight, Atlanta. Georgia's tax adds $3,186 to the salary this family needs.
-The gap is $42,216.
+# [screen: #8 Atlanta. Left $3,157. Price level 98.6. Buys $3,202.]
+Number eight, Atlanta. $3,157 left, and lower prices stretch it to $3,202.
 
 ## city7
-# [screen: #7 Chicago. Rent $1,620. Daycare $2,370. Needed $100,195. Salary $54,720. Tax $4,395.]
-Number seven, Chicago. The Illinois flat tax adds $4,395.
-That takes the family just past six figures, and one salary is $45,475 short.
+# [screen: #7 Chicago. Left $3,262. Price level 103.9. Buys $3,140.]
+Number seven, Chicago. There is more cash left than in Atlanta, $3,262.
+But higher prices mean it buys less: $3,140.
 
 ## city6
-# [screen: #6 Miami. Rent $2,151. Daycare $1,799. Needed $94,800. Salary $48,640. Tax $0.]
-Number six, Miami. This is the only city of the ten where rent costs more than daycare.
-There is no state income tax, but the typical salary is the lowest on the list. The gap is $46,160.
+# [screen: #6 Philadelphia. State and local tax $7,196. Left $3,099. Buys $3,102.]
+Number six, Philadelphia. State and city income tax take about $7,196 a year.
+Prices sit almost exactly at the national average, so $3,099 buys about $3,102.
 
 ## city5
-# [screen: #5 Philadelphia. State tax $3,120 + city wage tax $3,806. Arrow: #7 before tax, #5 after.]
-Number five, Philadelphia, and this is the biggest jump.
-Before tax it ranked seventh. Pennsylvania takes $3,120 and the city wage tax takes $3,806.
-The gap climbs to $47,316, past both Miami and Chicago.
+# [screen: #5 Los Angeles. Rent $2,170. Left $3,048. Price level 105.5. Buys $2,889.]
+Number five, Los Angeles. The highest rent on the list, $2,170 a month.
+$3,048 is left, and it buys $2,889.
 
 ## city4
-# [screen: #4 Phoenix. Rent $1,836. Daycare $2,433. Needed $104,115. Salary $51,380. Tax $1,615.]
-Number four, Phoenix. Arizona's tax is small here, about $1,615.
-Daycare does the damage: $2,433 a month. The gap is $52,735.
+# [screen: #4 New York. State and city tax $8,661. Left $3,087. Price level 108. Buys $2,858.]
+Number four, New York. It pays the most state and local income tax here, $8,661 a year.
+It also has the highest prices: $3,087 buys only $2,858.
 
 ## city3
-# [screen: #3 Los Angeles. Rent $2,170. Tax $1,884. Gap $56,734. Arrow: #2 before tax, #3 after.]
-Number three, Los Angeles. It has the highest rent of the ten, $2,170 a month.
-Before tax it was second. But at this income, with two kids, California's income tax comes to only about $1,884.
-The gap is $56,734.
+# [screen: #3 Phoenix. Health premium $8,493. Daycare $2,433. Buys $2,764.]
+Number three, Phoenix. Its health insurance share is the highest of the ten, $8,493 a year.
+Add daycare at $2,433 a month, and what is left buys $2,764.
 
 ## city2
-# [screen: #2 New York. State tax $5,596 + city tax $3,877. Gap $62,443. Arrow: #3 before tax, #2 after.]
-Number two, New York, which passes Los Angeles.
-A family living in the city pays about $5,596 to the state and $3,877 to the city.
-It needs $123,873, and one typical salary is $62,443 short.
+# [screen: #2 Miami. Left $2,851. Price level 106.3. Buys $2,682.]
+Number two, Miami. No state income tax does not save it.
+The pay is the lowest on the list and prices are high, so $2,851 buys just $2,682.
 
 ## city1
-# [screen: #1 Washington. Rent $2,168. Daycare $4,474. Tax $10,272. Needed $169,672. Gap $98,612.]
-Number one, Washington. Daycare for two is $4,474 a month, more than double the rent of $2,168.
-On top of that, income tax adds about $10,272, the most of any city here.
-Washington also has the highest typical salary on the list, $71,060.
-It does not come close. The gap is $98,612.
+# [screen: #1 Washington. Gross $142,120. Rent $2,168. Daycare $4,474. Left $2,507. Buys $2,420.]
+Number one, the tightest: Washington.
+This couple earns the most of any here, $142,120.
+Rent is $2,168. Daycare is $4,474, more than double the rent.
+$2,507 is left, and after local prices it buys $2,420.
 
 ## twist
-# [screen: before-tax and after-tax rankings side by side, lines cross.]
-So what did the tax change? Washington was first before tax, and it is still first.
-New York and Los Angeles swap places. Philadelphia climbs from seventh to fifth, and Miami and Chicago each drop one.
-Houston, Dallas and Miami add nothing, because their states have no income tax.
+# [screen: cash left vs what it buys, lines cross.]
+Here is what prices changed. On cash alone, Phoenix looked worse than Miami. Adjusted for prices, they swap.
+New York and Los Angeles swap too, and so do Chicago and Atlanta.
+Washington is last on both.
 
-## two_salaries
-# [screen: a second salary appears. Ten cities flip to covered or still short.]
-Now the fair question. Many families have two earners, so give this one two typical salaries.
-Houston, Dallas, Atlanta, Chicago, Miami and Philadelphia now clear the line.
-Four cities still do not.
-Los Angeles misses by $884, New York by $1,013 and Phoenix by $1,355. Those are close.
-Washington is still $27,552 short.
+## one_salary
+# [screen: one salary removed. Washington gap $98,612.]
+All of that needs two paychecks. My rent video and my daycare video showed how hard one income has it.
+To keep just rent and daycare at half of its pay, after state tax, a family in Washington needs $98,612 more than one typical salary.
 
 ## close
 # [screen: final ranking held. Sources and limits card.]
-These are estimates for one kind of family, using city tax rules and metro-wide wages and rent.
-Your taxes, credits and daycare bill can be very different, so treat this as a ranking, not a budget.
-Which city did I get closest to your experience, and which one did I miss? Tell me in the comments.
-If you want the next ranking, subscribe.
+# [record the calculator line only once the calculator is live]
+I am putting the numbers in a calculator, so you can enter your own salary, rent and daycare. The link will be pinned below.
+These are estimates for one kind of family. Treat this as a ranking, not a budget.
+Tell me in the comments where your city should be, and subscribe for the next one.

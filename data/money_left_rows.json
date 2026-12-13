@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "id": "washington",
+      "label": "Washington",
+      "value": 2420,
+      "detail": "Left $2,507 a month · Price level 103.6"
+    },
+    {
+      "id": "miami",
+      "label": "Miami",
+      "value": 2682,
+      "detail": "Left $2,851 a month · Price level 106.3"
+    },
+    {
+      "id": "phoenix",
+      "label": "Phoenix",
+      "value": 2764,
+      "detail": "Left $2,750 a month · Price level 99.5"
+    },
+    {
+      "id": "new-york",
+      "label": "New York",
+      "value": 2858,
+      "detail": "Left $3,087 a month · Price level 108.0"
+    },
+    {
+      "id": "los-angeles",
+      "label": "Los Angeles",
+      "value": 2889,
+      "detail": "Left $3,048 a month · Price level 105.5"
+    },
+    {
+      "id": "philadelphia",
+      "label": "Philadelphia",
+      "value": 3102,
+      "detail": "Left $3,099 a month · Price level 99.9"
+    },
+    {
+      "id": "chicago",
+      "label": "Chicago",
+      "value": 3140,
+      "detail": "Left $3,262 a month · Price level 103.9"
+    },
+    {
+      "id": "atlanta",
+      "label": "Atlanta",
+      "value": 3202,
+      "detail": "Left $3,157 a month · Price level 98.6"
+    },
+    {
+      "id": "dallas",
+      "label": "Dallas",
+      "value": 3519,
+      "detail": "Left $3,565 a month · Price level 101.3"
+    },
+    {
+      "id": "houston",
+      "label": "Houston",
+      "value": 3643,
+      "detail": "Left $3,574 a month · Price level 98.1"
+    }
+  ]
+}

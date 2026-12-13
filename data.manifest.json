@@ -27,6 +27,32 @@
       "notes": "Countdown rows made from state_tax_gap by scripts/build_state_tax_gap.py; same sources and limits.",
       "license": "derived; underlying sources are US government public data (BLS, Census, state/city tax authorities) plus Tax Foundation/NerdWallet secondary summaries of published tax law",
       "sha256": "33e9dc77d226932079daed2277b11d6f2e8e7abf838307e8d3f65e141ad5798a"
+    },
+    {
+      "id": "money_left_all",
+      "file": "data/money_left_all.json",
+      "sourceName": "BLS OEWS 2025 wages; ACS 2025 rent; DOL NDCP + BLS CPI daycare; 2025 federal, payroll, state and local tax; KFF State Health Facts 2025 health premium contribution; BEA Regional Price Parities 2024",
+      "url": "https://github.com/buildwith-manish/payrankedvideo5/blob/main/scripts/build_money_left.py",
+      "retrievedDate": "2026-12-13",
+      "dataYear": 2025,
+      "units": "USD per month",
+      "geography": "10 US metro areas",
+      "notes": "Two median earners, two children. Left after taxes, health premium, rent and daycare, then divided by the average of BEA goods and other-services price levels. Food, transport, out-of-pocket medical, sales and property tax are not subtracted. Estimates.",
+      "license": "derived; underlying sources are US government public data (BLS, Census, state/city tax authorities) plus Tax Foundation/NerdWallet secondary summaries of published tax law",
+      "sha256": "e74a005134f1acceb50941a9ec8bfdaeb1f3be639b03f1670bd3465979d94168"
+    },
+    {
+      "id": "money_left_rows",
+      "file": "data/money_left_rows.json",
+      "sourceName": "BLS OEWS 2025 wages; ACS 2025 rent; DOL NDCP + BLS CPI daycare; 2025 federal, payroll, state and local tax; KFF State Health Facts 2025 health premium contribution; BEA Regional Price Parities 2024",
+      "url": "https://github.com/buildwith-manish/payrankedvideo5/blob/main/scripts/build_money_left.py",
+      "retrievedDate": "2026-12-13",
+      "dataYear": 2025,
+      "units": "USD per month",
+      "geography": "10 US metro areas",
+      "notes": "Two median earners, two children. Left after taxes, health premium, rent and daycare, then divided by the average of BEA goods and other-services price levels. Food, transport, out-of-pocket medical, sales and property tax are not subtracted. Estimates.",
+      "license": "derived; underlying sources are US government public data (BLS, Census, state/city tax authorities) plus Tax Foundation/NerdWallet secondary summaries of published tax law",
+      "sha256": "78c0b15ad326db97bbeabea11641e36d9154c301ef34babc55ff96d9358efce1"
     }
   ]
 }

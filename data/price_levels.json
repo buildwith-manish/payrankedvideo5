@@ -1,0 +1,42 @@
+{
+  "Houston": {
+    "goods": 100.639,
+    "otherServices": 95.595
+  },
+  "Atlanta": {
+    "goods": 100.416,
+    "otherServices": 96.701
+  },
+  "Philadelphia": {
+    "goods": 96.833,
+    "otherServices": 103.052
+  },
+  "Dallas": {
+    "goods": 102.838,
+    "otherServices": 99.673
+  },
+  "Phoenix": {
+    "goods": 95.024,
+    "otherServices": 104.016
+  },
+  "Chicago": {
+    "goods": 107.258,
+    "otherServices": 100.492
+  },
+  "Washington": {
+    "goods": 104.847,
+    "otherServices": 102.321
+  },
+  "New York": {
+    "goods": 110.261,
+    "otherServices": 105.836
+  },
+  "Los Angeles": {
+    "goods": 106.623,
+    "otherServices": 104.362
+  },
+  "Miami": {
+    "goods": 103.556,
+    "otherServices": 109.113
+  }
+}
